@@ -1,0 +1,43 @@
+.page {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.accounts-card {
+  width: 100%;
+  max-width: 720px;
+  background: #ffffff;
+  color: #0b132b;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.accounts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+  display: grid;
+  gap: 10px;
+}
+
+.account-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; }
+.account-row { display: flex; align-items: center; justify-content: space-between; }
+.acct-number { font-weight: 700; }
+.balance { font-weight: 700; }
+.row-actions { margin-top: 8px; display: flex; justify-content: flex-end; }
+.secondary { background: transparent; color: #0b132b; border: 1px solid #94a3b8; border-radius: 8px; padding: 8px 10px; cursor: pointer; }
+.secondary:hover { background: #e2e8f0; }
+.muted { color: #64748b; }
+.small { font-size: 12px; }
+
+.account-form { display: grid; gap: 12px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.form-row label { display: grid; gap: 6px; }
+.form-row select,
+.form-row input { padding: 10px 12px; border-radius: 8px; border: 1px solid #cbd5e1; }
+
+
